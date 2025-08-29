@@ -1,0 +1,5 @@
+flask
+flask-moment
+flask-bootstrap
+Flask==2.3.4
+
